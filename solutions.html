@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIVtec 智胜科技 · 六大业务板块 | 企业数智化一站式解决方案</title>
+<style>
+:root{
+  --primary:#1a5c38; --primary-d:#134529; --primary-l:#2a7a4e;
+  --accent:#c0392b; --accent-l:#e74c3c;
+  --ink:#1f2933; --muted:#5b6b73; --line:#e3e9e6;
+  --bg:#f6f9f7; --card:#ffffff; --soft:#eef5f0;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;font-size:15px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* ===== 顶部 ===== */
+.hero{background:linear-gradient(135deg,var(--primary-d) 0%,var(--primary) 55%,var(--primary-l) 100%);color:#fff;padding:64px 0 76px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-90px;top:-90px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.05)}
+.hero:before{content:"";position:absolute;left:-60px;bottom:-140px;width:320px;height:320px;border-radius:50%;background:rgba(255,255,255,.04)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.5px;margin-bottom:26px}
+.brand .logo{width:38px;height:38px;border-radius:9px;background:#fff;display:grid;place-items:center;color:var(--primary);font-size:21px}
+.brand span{font-size:20px}
+.brand small{font-size:11px;font-weight:400;opacity:.8;display:block;letter-spacing:2px}
+.hero h1{font-size:38px;line-height:1.35;max-width:760px;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:#ffd7d2}
+.hero p.sub{font-size:17px;opacity:.92;max-width:720px;margin-bottom:28px}
+.hero .badges{display:flex;flex-wrap:wrap;gap:10px}
+.hero .badges span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);padding:6px 14px;border-radius:30px;font-size:13px}
+.hero .metric{display:flex;gap:38px;margin-top:34px;flex-wrap:wrap}
+.hero .metric div b{display:block;font-size:30px;line-height:1.2;color:#fff}
+.hero .metric div small{font-size:12px;opacity:.8}
+
+/* ===== 目录 ===== */
+.nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;box-shadow:0 2px 14px rgba(0,0,0,.04)}
+.nav .wrap{display:flex;gap:6px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.nav a{color:var(--muted);text-decoration:none;font-size:13px;padding:6px 12px;border-radius:20px;white-space:nowrap;transition:.2s}
+.nav a:hover{background:var(--soft);color:var(--primary)}
+
+/* ===== 通用区块 ===== */
+section{padding:60px 0}
+.sec-head{text-align:center;margin-bottom:38px}
+.sec-head .tag{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:3px}
+.sec-head h2{font-size:30px;margin:8px 0 10px;color:var(--primary-d)}
+.sec-head p{color:var(--muted);max-width:680px;margin:0 auto}
+
+/* 介绍条 */
+.intro{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px 34px;margin-bottom:30px;box-shadow:0 4px 20px rgba(26,92,56,.05)}
+.intro h3{color:var(--primary-d);font-size:20px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.intro p{color:var(--muted);margin-bottom:8px}
+.intro .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+.intro .grid div{background:var(--soft);border-radius:10px;padding:14px 16px}
+.intro .grid b{display:block;color:var(--primary);font-size:15px;margin-bottom:2px}
+.intro .grid small{color:var(--muted);font-size:12px}
+
+/* 板块卡片 */
+.block{background:var(--card);border:1px solid var(--line);border-radius:18px;margin-bottom:26px;overflow:hidden;box-shadow:0 6px 26px rgba(26,92,56,.05)}
+.block-top{padding:30px 34px 26px;background:linear-gradient(100deg,#f2f8f4 0%,#fff 80%);border-bottom:1px solid var(--line);display:flex;gap:20px;align-items:flex-start}
+.block-ico{width:56px;height:56px;flex:none;border-radius:14px;background:var(--primary);color:#fff;display:grid;place-items:center;font-size:27px}
+.block-top h3{font-size:23px;color:var(--primary-d);margin-bottom:4px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.num{font-size:12px;background:var(--accent);color:#fff;border-radius:20px;padding:2px 10px;font-weight:600;letter-spacing:1px}
+.block-top .slogan{color:var(--accent);font-weight:600;font-size:14px}
+.block-body{padding:26px 34px 32px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:820px){.cols{grid-template-columns:1fr}}
+.col h4{font-size:15px;color:var(--primary);margin-bottom:10px;padding-left:10px;border-left:3px solid var(--accent)}
+.pain{list-style:none}
+.pain li{position:relative;padding-left:20px;margin-bottom:7px;color:var(--muted);font-size:14px}
+.pain li:before{content:"✕";position:absolute;left:0;color:var(--accent);font-weight:700}
+.sol{list-style:none}
+.sol li{position:relative;padding-left:20px;margin-bottom:7px;color:var(--muted);font-size:14px}
+.sol li:before{content:"✓";position:absolute;left:0;color:var(--primary);font-weight:700}
+.case{background:var(--soft);border-radius:12px;padding:16px 18px;margin-top:18px}
+.case b{color:var(--primary-d);display:block;margin-bottom:5px;font-size:14px}
+.case p{font-size:13px;color:var(--muted)}
+.case blockquote{margin-top:8px;padding-left:12px;border-left:3px solid var(--accent);font-size:13px;color:var(--ink);font-style:italic}
+
+/* 价格表 */
+.price{margin-top:22px;width:100%;border-collapse:collapse;font-size:13px}
+.price th,.price td{border:1px solid var(--line);padding:9px 12px;text-align:left}
+.price th{background:var(--primary);color:#fff;font-weight:600}
+.price tr:nth-child(even) td{background:#fafcfb}
+.price td:last-child{color:var(--accent);font-weight:700;white-space:nowrap}
+.note{font-size:12px;color:var(--muted);margin-top:8px}
+
+/* CTA 条 */
+.cta{display:flex;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(100deg,var(--primary) 0%,var(--primary-l) 100%);color:#fff;border-radius:14px;padding:20px 26px;margin-top:24px;flex-wrap:wrap}
+.cta b{font-size:17px}
+.cta p{font-size:13px;opacity:.9;margin-top:3px}
+.cta .phone{font-size:20px;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+
+/* 结尾 */
+.foot{background:var(--primary-d);color:#fff;padding:44px 0;text-align:center}
+.foot h3{font-size:22px;margin-bottom:10px}
+.foot p{opacity:.85;font-size:14px;max-width:700px;margin:0 auto 18px}
+.foot .contact{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;font-size:14px}
+.foot .contact span{background:rgba(255,255,255,.1);padding:8px 18px;border-radius:24px}
+.foot small{display:block;margin-top:22px;opacity:.6;font-size:12px}
+
+/* 打印优化 */
+@media print{
+  .nav{display:none}
+  body{background:#fff;font-size:12px}
+  .block,.intro{break-inside:avoid;box-shadow:none}
+  section{padding:24px 0}
+  .hero{padding:36px 0}
+  .block-top{padding:18px 22px}
+  .block-body{padding:18px 22px}
+}
+</style>
+</head>
+<body>
+
+<!-- 顶部 -->
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><div class="logo">A</div><div><span>AIVtec 智胜科技</span><small>北京蓝海智胜科技有限公司</small></div></div>
+    <h1>让网络更安全，让数据归自己，<br>让 AI 真正为业务<em>产生价值</em></h1>
+    <p class="sub">从 WiFi 全覆盖到内生安全架构，六大业务板块覆盖企业数智化的每一个关键环节。前华为网络专家领衔，公司持有内生安全架构国家专利，服务中小企业与传统制造业。</p>
+    <div class="badges">
+      <span>◆ 内生安全架构国家专利（公司持有）</span><span>◆ 前华为专家团队</span><span>◆ 创始人 9 项发明专利（职务发明）</span><span>◆ 等保 2.0 覆盖度 97%</span>
+    </div>
+    <div class="metric">
+      <div><b>14 年</b><small>行业深耕</small></div>
+      <div><b>2 小时</b><small>企业微信响应</small></div>
+      <div><b>6 大</b><small>业务板块</small></div>
+    </div>
+  </div>
+</header>
+
+<!-- 导航 -->
+<nav class="nav"><div class="wrap">
+  <a href="#overview">方案总览</a>
+  <a href="#b1">① WiFi 覆盖</a>
+  <a href="#b2">② 网络安全</a>
+  <a href="#b3">③ 私有化办公</a>
+  <a href="#b4">④ AI 数字员工</a>
+  <a href="#b5">⑤ AI 算力平台</a>
+  <a href="#b6">⑥ 内生安全</a>
+  <a href="#contact">联系我们</a>
+</div></nav>
+
+<!-- 总览 -->
+<section id="overview"><div class="wrap">
+  <div class="sec-head"><div class="tag">SOLUTION OVERVIEW</div><h2>六大板块 · 一条完整链路</h2><p>从入口级网络优化，到核心产品私有化办公，再到终极方案内生安全架构——按企业发展阶段循序渐进，每一块都能独立交付，也能无缝协同。</p></div>
+  <div class="intro">
+    <h3>🎯 我们的定位</h3>
+    <p>我们不是卖设备的集成商，而是帮企业把「网络 · 数据 · AI · 安全」变成可信赖基础设施的技术伙伴。所有方案坚持三个原则：数据主权归客户、开源优先降低成本、标准化交付可复制。</p>
+    <div class="grid">
+      <div><b>入口级 · 低门槛</b><small>WiFi 全覆盖与网络优化：从解决"卡、断、慢"开始建立信任</small></div>
+      <div><b>需求升级 · 合规驱动</b><small>网络安全检测与保障：三层防护 + 等保 2.0 合规咨询</small></div>
+      <div><b>核心产品 · 数据主权</b><small>私有化办公：私有云盘 + 在线协同 + 安全存储 三位一体</small></div>
+      <div><b>增值服务 · 降本增效</b><small>AI 数字员工：按角色定制，一次买断替代按人头招人</small></div>
+      <div><b>基础设施 · 自主可控</b><small>AI 算力平台：私有化大模型 + 私有知识库，数据不出内网</small></div>
+      <div><b>终极方案 · 专利壁垒</b><small>内生安全架构：把安全内嵌进网络架构本身，而非外挂设备</small></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 板块 1 -->
+<section id="b1"><div class="wrap">
+<div class="block">
+  <div class="block-top">
+    <div class="block-ico">📡</div>
+    <div><h3>WiFi 全覆盖与网络优化 <span class="num">01</span></h3><div class="slogan">让企业网络从"能连上"变成"随时快"</div></div>
+  </div>
+  <div class="block-body">
+    <div class="cols">
+      <div><h4>客户痛点</h4><ul class="pain">
+        <li>会议室 WiFi 断连，视频会议卡成 PPT，客户印象打折</li>
+        <li>办公区信号死角，员工被迫"蹲点办公"</li>
+        <li>下班前网速忽快忽慢，关键业务时段掉链子</li>
+        <li>访客联网不安全，插根网线就能进内网</li>
+        <li>多 AP 互相干扰，手机一直"跳"，体验极差</li>
+      </ul></div>
+      <div><h4>我们的方案</h4><ul class="sol">
+        <li>现场勘测：热图扫描 + 信号强度分析，免费出《网络现状诊断报告》</li>
+        <li>精准设计：AP 点位与信道规划（2.4G + 5G + 6G 三频优化）</li>
+        <li>专业部署：企业级 AP + PoE 交换机，不走明线、不影响办公</li>
+        <li>智能漫游 802.11r/k/v，视频会议不中断；VLAN 三网隔离</li>
+        <li>验收测试 + 3 次现场调优，直到你满意</li>
+      </ul></div>
+    </div>
+    <div class="case"><b>📌 客户案例｜北京某律所（80 人，3 层办公室）</b>
+      <p>改造前：视频会议卡顿、靠窗工位无信号、访客直连办公 WiFi。改造后：全区域信号强度 ≥ -70dBm，视频会议零卡顿；访客网络独立、一键生成当日密码；网络故障从每月 3-5 次降至 <b>0 次</b>（运行 8 个月）。</p>
+      <blockquote>"之前每次视频会议都提心吊胆，现在稳得一批。访客网络隔离也让我们对数据安全更有底。"——律所行政主管</blockquote>
+    </div>
+    <table class="price"><tr><th>服务包</th><th>适用</th><th>价格</th></tr>
+      <tr><td>基础覆盖包（≤8 AP）</td><td>小型办公室 ≤50 人</td><td>¥8,000 起</td></tr>
+      <tr><td>标准覆盖包（≤20 AP + 3 次调优）</td><td>中型企业 50-150 人</td><td>¥18,000 起</td></tr>
+      <tr><td>企业级包（AC 集中管控 + 冗余）</td><td>大型企业 / 多楼层</td><td>¥35,000 起</td></tr>
+      <tr><td>车间/仓库专项（IP67 工业级）</td><td>制造业 / 物流</td><td>¥25,000 起</td></tr>
+    </table>
+    <p class="note">设备代采不加价，提供原厂发票；首年免费维护，次年按项目总额 10%。</p>
+    <div class="cta"><div><b>📞 免费获取《网络现状诊断报告》</b><p>24 小时上门勘测，3 天内交付诊断报告 + 优化方案</p></div><div class="phone">186-0128-1065</div></div>
+  </div>
+</div>
+</div></section>
+
+<!-- 板块 2 -->
+<section id="b2"><div class="wrap">
+<div class="block">
+  <div class="block-top">
+    <div class="block-ico">🛡️</div>
+    <div><h3>网络安全检测与保障 <span class="num">02</span></h3><div class="slogan">合规不是成本，是底线。我们来帮你守住。</div></div>
+  </div>
+  <div class="block-body">
+    <div class="cols">
+      <div><h4>客户痛点</h4><ul class="pain">
+        <li>等保 2.0 要求不明，不知道从哪下手，检查不通过业务受限</li>
+        <li>防火墙配了但规则混乱，形同虚设</li>
+        <li>员工弱密码、系统裸奔；没有日志审计，出事查不到源头</li>
+        <li>补丁不及时，勒索病毒加密全部文件</li>
+        <li>90% 的中小企业，不知道自己已经被入侵了</li>
+      </ul></div>
+      <div><h4>三层防护体系</h4><ul class="sol">
+        <li>边界防护：防火墙 + IPS/IDS 联动，异常流量实时阻断</li>
+        <li>内网加固：VLAN 隔离 + 最小权限，离职账号即回收</li>
+        <li>审计追溯：日志保留 6 个月以上，异常实时告警到企业微信</li>
+        <li>等保 2.0 三级咨询：自研架构覆盖度 <b>97%</b>（行业平均 60-70%）</li>
+        <li>应急响应：2 小时远程 / 4 小时到场 / 24 小时恢复业务</li>
+      </ul></div>
+    </div>
+    <div class="case"><b>📌 客户案例｜北京某制造企业（200 人，等保三级达标）</b>
+      <p>改造前：等保差距 40+ 项、勒索病毒中过 2 次靠交赎金恢复、无日志审计。改造后：等保 2.0 三级<b>一次通过</b>；部署内生安全架构，勒索病毒 <b>0 次</b>复发（运行 12 个月）。</p>
+      <blockquote>"之前觉得等保就是花钱买个证，现在才明白是真能防住攻击。上次勒索病毒全网爆发，我们毫发无损。"——IT 负责人</blockquote>
+    </div>
+    <table class="price"><tr><th>服务</th><th>内容</th><th>价格</th></tr>
+      <tr><td>安全评估</td><td>全身体检 + 整改建议，3-5 天</td><td>¥3,000（可抵扣）</td></tr>
+      <tr><td>整改加固</td><td>按报告逐项加固，1-2 周</td><td>¥12,000 起</td></tr>
+      <tr><td>等保咨询（全包）</td><td>差距分析→整改→测评配合，4-12 周</td><td>¥30,000 起</td></tr>
+      <tr><td>应急响应（单次）</td><td>被黑 / 中病毒现场救援</td><td>¥8,000</td></tr>
+      <tr><td>年维保</td><td>12 次巡检 + 紧急响应 + 合规咨询</td><td>¥36,000</td></tr>
+    </table>
+    <p class="note">打包优惠：安全评估 + 整改加固 + 年维保 = ¥45,000（省 ¥6,000）；测评机构费另计。</p>
+    <div class="cta"><div><b>🛡️ 免费获取《企业安全自检清单》</b><p>10 分钟自查，发现问题预约免费 30 分钟咨询</p></div><div class="phone">186-0128-1065</div></div>
+  </div>
+</div>
+</div></section>
+
+<!-- 板块 3 -->
+<section id="b3"><div class="wrap">
+<div class="block">
+  <div class="block-top">
+    <div class="block-ico">💾</div>
+    <div><h3>私有化办公与数字基础设施 <span class="num">03</span></h3><div class="slogan">数据主权归你，不依赖公有云</div></div>
+  </div>
+  <div class="block-body">
+    <div class="cols">
+      <div><h4>客户痛点</h4><ul class="pain">
+        <li>公有云按人头月费，100 人 5 年 ¥360,000，越用越贵</li>
+        <li>员工离职带走客户资料，文件散落在个人电脑和微信</li>
+        <li>版本混乱、"最终版2.docx"，用错版本签错合同</li>
+        <li>多地分支数据分散，无统一存储与备份</li>
+      </ul></div>
+      <div><h4>三位一体方案</h4><ul class="sol">
+        <li><b>私有云盘</b>：文件集中管理，权限/分享/版本/全文检索</li>
+        <li><b>在线协同文档</b>：多人实时编辑，主流 Office 格式 100% 兼容</li>
+        <li><b>安全存储底座</b>：数据完整性保护 + 快照 + 3-2-1 备份，故障恢复 &lt; 4 小时</li>
+        <li>数字基础设施：企业邮箱、获客型官网、营销平台、域名与 SSL</li>
+        <li>5 年总成本约 <b>¥58,000</b>（买断），仅为公有云的 1/6</li>
+      </ul></div>
+    </div>
+    <div class="case"><b>📌 客户案例｜北京某设计公司（60 人，创意行业）</b>
+      <p>3 年成本对比：钉钉专业版 ¥64,800、Office365 ¥129,600、AIVtec 私有化套件买断 <b>¥48,000</b>——数据还在自己手里，协作效率提升 40%。</p>
+    </div>
+    <table class="price"><tr><th>版本</th><th>内容</th><th>价格</th></tr>
+      <tr><td>基础版</td><td>安全存储 + 私有云盘基础功能，≤20 人</td><td>¥12,800</td></tr>
+      <tr><td>专业版</td><td>基础版 + 在线协同文档 + 企业邮箱 + 移动端，20-100 人</td><td>¥25,000</td></tr>
+      <tr><td>旗舰版</td><td>专业版 + 内生安全 + 日志审计 + AI 接入，100+ 人</td><td>¥50,000</td></tr>
+      <tr><td>获客型官网（可选）</td><td>SEO 官网 + 微信小程序 + 客户管理</td><td>¥15,000</td></tr>
+      <tr><td>年维保</td><td>12 次巡检 + 紧急响应 + 版本升级</td><td>¥8,000/年</td></tr>
+    </table>
+    <p class="note">参考硬件：专用存储主机（16GB 内存 / 16TB 安全阵列）约 ¥8,500。</p>
+    <div class="cta"><div><b>💾 免费获取《企业数据主权自查清单》</b><p>看看你的数据究竟掌握在谁手里</p></div><div class="phone">186-0128-1065</div></div>
+  </div>
+</div>
+</div></section>
+
+<!-- 板块 4 -->
+<section id="b4"><div class="wrap">
+<div class="block">
+  <div class="block-top">
+    <div class="block-ico">🤖</div>
+    <div><h3>AI 数字员工 <span class="num">04</span></h3><div class="slogan">按角色定制，一次买断替代按人头招人</div></div>
+  </div>
+  <div class="block-body">
+    <div class="cols">
+      <div><h4>客户痛点</h4><ul class="pain">
+        <li>招一个客服 ≈ ¥90,000/年；销售助理 ≈ ¥110,000/年</li>
+        <li>数据分析师 ≈ ¥200,000/年，人力成本越来越高</li>
+        <li>重复性问题占用大量人力，真正创造价值的事没人做</li>
+        <li>公有云 AI 按调用量付费，越用越贵，数据还要出境</li>
+      </ul></div>
+      <div><h4>五种角色，按岗定制</h4><ul class="sol">
+        <li><b>智能客服</b>：7×24 回复 + 工单 + 多语言 —— ¥12,000</li>
+        <li><b>销售助手</b>：线索筛选 + 自动跟进 + 话术推荐 —— ¥25,000</li>
+        <li><b>数据分析师</b>：自然语言查数 + 自动报表 + 预测 —— ¥35,000</li>
+        <li><b>内容运营</b>：自动写文章 + 多平台适配 —— ¥18,000</li>
+        <li><b>IT 运维助手</b>：监控 + 告警 + 自动处理 —— ¥20,000</li>
+      </ul></div>
+    </div>
+    <div class="case"><b>📌 客户案例｜北京某律师事务所（40 人）</b>
+      <p>招 1 个全职客服 3 年成本约 ¥270,000（工资 + 五险一金）；AIVtec AI 客服买断 <b>¥35,000</b>，7×24 在线，且客户数据不出内网。</p>
+    </div>
+    <table class="price"><tr><th>角色</th><th>核心能力</th><th>起步价</th></tr>
+      <tr><td>智能客服</td><td>7×24 回复 + 工单 + 多语言</td><td>¥12,000</td></tr>
+      <tr><td>销售助手</td><td>线索筛选 + 自动跟进 + 话术推荐</td><td>¥25,000</td></tr>
+      <tr><td>数据分析师</td><td>自然语言查数 + 自动报表 + 预测</td><td>¥35,000</td></tr>
+      <tr><td>内容运营</td><td>自动写文章 + 多平台适配</td><td>¥18,000</td></tr>
+      <tr><td>IT 运维助手</td><td>监控 + 告警 + 自动处理</td><td>¥20,000</td></tr>
+    </table>
+    <p class="note">均含部署 + 训练 + 3 个月调优；3 年总成本约为公有云 AI 的 1/3。</p>
+    <div class="cta"><div><b>🤖 免费获取《AI 数字员工场景清单》</b><p>看看哪些岗位最适合交给 AI</p></div><div class="phone">186-0128-1065</div></div>
+  </div>
+</div>
+</div></section>
+
+<!-- 板块 5 -->
+<section id="b5"><div class="wrap">
+<div class="block">
+  <div class="block-top">
+    <div class="block-ico">⚡</div>
+    <div><h3>AI 算力平台 <span class="num">05</span></h3><div class="slogan">大模型私有化部署，数据不出内网</div></div>
+  </div>
+  <div class="block-body">
+    <div class="cols">
+      <div><h4>客户痛点</h4><ul class="pain">
+        <li>公有云 AI 是"受限 AI"：按调用量付费，100 人企业年费 ¥200,000+</li>
+        <li>敏感数据上传公有云，违反合规要求，客户不放心</li>
+        <li>模型不可用私有数据训练，回答不专业</li>
+        <li>多家 SaaS 各买一套，重复建设、成本失控</li>
+      </ul></div>
+      <div><h4>三位一体能力</h4><ul class="sol">
+        <li><b>私有化大模型部署</b>：多模型管理 + 本地推理，¥20,000 起</li>
+        <li><b>私有知识库</b>：检索增强，让 AI 用你的数据回答，¥15,000 起</li>
+        <li><b>平台管理</b>：统一模型调度、权限控制、用量审计</li>
+        <li>7 家分支可统一接入，模型复用，3 年成本降约 70%</li>
+        <li>标准/企业一体机开箱即用，50-200 人规模全覆盖</li>
+      </ul></div>
+    </div>
+    <div class="case"><b>📌 客户案例｜北京某制造企业（300 人，冶金行业）</b>
+      <p>公有云大模型 3 年费用 ¥450,000+；AIVtec 私有化平台买断 <b>¥280,000</b>，工艺文档与生产数据全程留在内网，模型按企业语料定制。</p>
+    </div>
+    <table class="price"><tr><th>服务包</th><th>内容</th><th>价格</th></tr>
+      <tr><td>平台部署包</td><td>算力平台 + 1 个模型 + 调优（已有硬件）</td><td>¥20,000</td></tr>
+      <tr><td>知识库构建包</td><td>知识库 + 检索增强部署 + 3 个月维护</td><td>¥15,000</td></tr>
+      <tr><td>标准一体机</td><td>平台 + 知识库 + 专用算力硬件，≤50 人</td><td>¥120,000</td></tr>
+      <tr><td>企业级一体机</td><td>标准机 + 多模型 + 高可用，50-200 人</td><td>¥280,000</td></tr>
+      <tr><td>超大规模定制</td><td>多卡并行 + 模型微调，200+ 人</td><td>¥500,000 起</td></tr>
+    </table>
+    <p class="note">年维保 ¥36,000（12 次巡检 + 紧急响应 + 模型升级）。</p>
+    <div class="cta"><div><b>⚡ 免费获取《AI 算力平台选型指南》</b><p>公有云 vs 私有化，算清 3 年总账</p></div><div class="phone">186-0128-1065</div></div>
+  </div>
+</div>
+</div></section>
+
+<!-- 板块 6 -->
+<section id="b6"><div class="wrap">
+<div class="block">
+  <div class="block-top">
+    <div class="block-ico">🔐</div>
+    <div><h3>内生安全架构 <span class="num">06</span></h3><div class="slogan">安全不是附加功能，而是网络的内生属性</div></div>
+  </div>
+  <div class="block-body">
+    <div class="cols">
+      <div><h4>客户痛点</h4><ul class="pain">
+        <li>传统安全是"打补丁式"：堆设备、加规则，永远跟不上攻击</li>
+        <li>外挂式安全设备成本高、管理复杂，还形成新的攻击面</li>
+        <li>军工 / 金融 / 核电客户要求 100% 自主可控，一般方案过不了合规</li>
+        <li>等保测评准备周期长，整改反复，影响业务上线</li>
+      </ul></div>
+      <div><h4>国家专利技术</h4><ul class="sol">
+        <li><b>白名单转发</b>：未知流量默认拒绝，从源头消除木马/病毒/DDoS</li>
+        <li><b>认证→授权→审计</b>三步闭环，全程留痕</li>
+        <li><b>自动学习模式</b>：降低部署成本，现有设备可利旧</li>
+        <li>对等保 2.0 三级覆盖度 <b>97%</b>（行业平均 60-70%）</li>
+        <li>公司持有专利 WO 2025/180269 A1 / CN 202410208320.X，可查证</li>
+      </ul></div>
+    </div>
+    <div class="case"><b>📌 客户案例｜北京某金融机构（等保 2.0 三级达标）</b>
+      <p>传统方案（设备 + 3 年维保）约 ¥1,200,000；AIVtec 内生安全架构 <b>¥680,000</b>，一次通过等保测评，安全能力内嵌网络本身。</p>
+    </div>
+    <table class="price"><tr><th>服务包</th><th>内容</th><th>价格</th></tr>
+      <tr><td>架构设计包</td><td>现状评估 + 架构设计 + POC 验证（必须先做）</td><td>¥80,000</td></tr>
+      <tr><td>标准部署包</td><td>架构设计 + 全面部署 + 等保咨询，≤500 人</td><td>¥150,000</td></tr>
+      <tr><td>企业级部署包</td><td>标准包 + 高可用 + 工控协议适配</td><td>¥500,000</td></tr>
+      <tr><td>涉密网络专项</td><td>企业级包 + 国产化适配 + 涉密合规，军工/政府</td><td>¥800,000</td></tr>
+      <tr><td>年维保</td><td>12 次巡检 + 紧急响应 + 等保复评支持</td><td>¥60,000/年</td></tr>
+    </table>
+    <p class="note">等保测评费另计（测评机构收 ¥50,000-80,000）；签约即免 POC 费。</p>
+    <div class="cta"><div><b>🔐 免费获取《内生安全架构技术白皮书》</b><p>专利原理 + 等保覆盖度对照表</p></div><div class="phone">186-0128-1065</div></div>
+  </div>
+</div>
+</div></section>
+
+<!-- 结尾 -->
+<footer class="foot" id="contact"><div class="wrap">
+  <h3>从一次免费诊断开始</h3>
+  <p>无论您正被网络卡顿困扰、还是为数据安全与合规发愁——先聊聊，我们免费出一份诊断报告，再谈方案。让 IT 从"成本中心"变成业务增长的助推器。</p>
+  <div class="contact">
+    <span>📞 186-0128-1065</span><span>✉ sales@aivtec.cn</span><span>🌐 www.wlct365.com</span><span>💬 企业微信扫码咨询</span>
+  </div>
+  <small>北京蓝海智胜科技有限公司 · AIVtec 智胜科技 ｜ 前华为专家团队 · 公司持有内生安全架构国家专利</small>
+</div></footer>
+
+</body>
+</html>
