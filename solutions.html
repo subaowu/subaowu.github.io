@@ -95,8 +95,12 @@ section{padding:60px 0}
 .foot{background:var(--primary-d);color:#fff;padding:44px 0;text-align:center}
 .foot h3{font-size:22px;margin-bottom:10px}
 .foot p{opacity:.85;font-size:14px;max-width:700px;margin:0 auto 18px}
-.foot .contact{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;font-size:14px}
+.foot .contact{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;font-size:14px;align-items:center}
 .foot .contact span{background:rgba(255,255,255,.1);padding:8px 18px;border-radius:24px}
+.wecom{display:inline-flex;align-items:center;gap:14px;background:rgba(255,255,255,.1);padding:8px 16px 8px 8px;border-radius:14px;text-align:left}
+.wecom img{width:64px;height:64px;border-radius:8px;background:#fff;padding:4px;object-fit:contain}
+.wecom b{display:block;font-size:14px;color:#fff}
+.wecom small{display:block;font-size:12px;opacity:.75;margin-top:2px}
 .foot small{display:block;margin-top:22px;opacity:.6;font-size:12px}
 
 /* 打印优化 */
@@ -399,7 +403,11 @@ section{padding:60px 0}
   <h3>从一次免费诊断开始</h3>
   <p>无论您正被网络卡顿困扰、还是为数据安全与合规发愁——先聊聊，我们免费出一份诊断报告，再谈方案。让 IT 从"成本中心"变成业务增长的助推器。</p>
   <div class="contact">
-    <span>📞 186-0128-1065</span><span>✉ sales@aivtec.cn</span><span>🌐 www.wlct365.com</span><span>💬 企业微信扫码咨询</span>
+    <span>📞 186-0128-1065</span><span>✉ sales@aivtec.cn</span><span>🌐 www.wlct365.com</span>
+    <a class="wecom" href="wecom-qrcode.png" target="_blank" rel="noopener">
+      <img src="wecom-qrcode.png" alt="企业微信二维码">
+      <span><b>💬 企业微信咨询</b><small>点击放大 · 扫码添加</small></span>
+    </a>
   </div>
   <small>北京蓝海智胜科技有限公司 · AIVtec 智胜科技 ｜ 前华为专家团队 · 公司持有内生安全架构国家专利</small>
 </div></footer>
