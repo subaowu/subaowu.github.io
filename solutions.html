@@ -84,6 +84,12 @@ section{padding:60px 0}
 .price tr:nth-child(even) td{background:#fafcfb}
 .price td:last-child{color:var(--accent);font-weight:700;white-space:nowrap}
 .note{font-size:12px;color:var(--muted);margin-top:8px}
+/* 起步价锚点 */
+.anchor{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--soft);border:1px dashed var(--primary-l);border-radius:12px;padding:16px 22px}
+.anchor .txt{font-size:13px;color:var(--muted)}
+.anchor .txt b{display:block;color:var(--primary-d);font-size:14px;margin-bottom:2px}
+.anchor .from{font-size:22px;color:var(--accent);font-weight:800;white-space:nowrap}
+.anchor .from small{font-size:12px;font-weight:400;color:var(--muted);display:block;text-align:right}
 
 /* CTA 条 */
 .cta{display:flex;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(100deg,var(--primary) 0%,var(--primary-l) 100%);color:#fff;border-radius:14px;padding:20px 26px;margin-top:24px;flex-wrap:wrap}
@@ -191,12 +197,7 @@ section{padding:60px 0}
       <p>改造前：视频会议卡顿、靠窗工位无信号、访客直连办公 WiFi。改造后：全区域信号强度 ≥ -70dBm，视频会议零卡顿；访客网络独立、一键生成当日密码；网络故障从每月 3-5 次降至 <b>0 次</b>（运行 8 个月）。</p>
       <blockquote>"之前每次视频会议都提心吊胆，现在稳得一批。访客网络隔离也让我们对数据安全更有底。"——律所行政主管</blockquote>
     </div>
-    <table class="price"><tr><th>服务包</th><th>适用</th><th>价格</th></tr>
-      <tr><td>基础覆盖包（≤8 AP）</td><td>小型办公室 ≤50 人</td><td>¥8,000 起</td></tr>
-      <tr><td>标准覆盖包（≤20 AP + 3 次调优）</td><td>中型企业 50-150 人</td><td>¥18,000 起</td></tr>
-      <tr><td>企业级包（AC 集中管控 + 冗余）</td><td>大型企业 / 多楼层</td><td>¥35,000 起</td></tr>
-      <tr><td>车间/仓库专项（IP67 工业级）</td><td>制造业 / 物流</td><td>¥25,000 起</td></tr>
-    </table>
+    <div class="anchor"><div class="txt"><b>小型办公室起步 · 覆盖整个办公区</b>按面积、墙体结构与 AP 数量实勘后出正式报价，勘测与诊断报告免费</div><div class="from">¥8,000<small>起</small></div></div>
     <div class="cta"><div><b>📞 免费获取《网络现状诊断报告》</b><p>24 小时上门勘测，3 天内交付诊断报告 + 优化方案</p></div><div class="phone">186-0128-1065</div></div>
   </div>
 </div>
@@ -230,14 +231,7 @@ section{padding:60px 0}
       <p>改造前：等保差距 40+ 项、勒索病毒中过 2 次靠交赎金恢复、无日志审计。改造后：等保 2.0 三级<b>一次通过</b>；部署内生安全架构，勒索病毒 <b>0 次</b>复发（运行 12 个月）。</p>
       <blockquote>"之前觉得等保就是花钱买个证，现在才明白是真能防住攻击。上次勒索病毒全网爆发，我们毫发无损。"——IT 负责人</blockquote>
     </div>
-    <table class="price"><tr><th>服务</th><th>内容</th><th>价格</th></tr>
-      <tr><td>安全评估</td><td>全身体检 + 整改建议，3-5 天</td><td>¥3,000（可抵扣）</td></tr>
-      <tr><td>整改加固</td><td>按报告逐项加固，1-2 周</td><td>¥12,000 起</td></tr>
-      <tr><td>等保咨询（全包）</td><td>差距分析→整改→测评配合，4-12 周</td><td>¥30,000 起</td></tr>
-      <tr><td>应急响应（单次）</td><td>被黑 / 中病毒现场救援</td><td>¥8,000</td></tr>
-      <tr><td>年维保</td><td>12 次巡检 + 紧急响应 + 合规咨询</td><td>¥36,000</td></tr>
-    </table>
-    <p class="note">打包优惠：安全评估 + 整改加固 + 年维保 = ¥45,000（省 ¥6,000）；测评机构费另计。</p>
+    <div class="anchor"><div class="txt"><b>安全评估起步 · 评估费可从后续整改中抵扣</b>等保咨询、整改加固、应急响应按需组合，评估报告出具后正式报价；测评机构费另计</div><div class="from">¥3,000<small>起</small></div></div>
     <div class="cta"><div><b>🛡️ 免费获取《企业安全自检清单》</b><p>10 分钟自查，发现问题预约免费 30 分钟咨询</p></div><div class="phone">186-0128-1065</div></div>
   </div>
 </div>
@@ -269,13 +263,7 @@ section{padding:60px 0}
     <div class="case"><b>📌 客户案例｜北京某设计公司（60 人，创意行业）</b>
       <p>3 年成本对比：钉钉专业版 ¥64,800、Office365 ¥129,600、AIVtec 私有化套件买断 <b>¥48,000</b>——数据还在自己手里，协作效率提升 40%。</p>
     </div>
-    <table class="price"><tr><th>版本</th><th>内容</th><th>价格</th></tr>
-      <tr><td>基础版</td><td>安全存储 + 私有云盘基础功能，≤20 人</td><td>¥12,800</td></tr>
-      <tr><td>专业版</td><td>基础版 + 在线协同文档 + 企业邮箱 + 移动端，20-100 人</td><td>¥25,000</td></tr>
-      <tr><td>旗舰版</td><td>专业版 + 内生安全 + 日志审计 + AI 接入，100+ 人</td><td>¥50,000</td></tr>
-      <tr><td>获客型官网（可选）</td><td>SEO 官网 + 微信小程序 + 客户管理</td><td>¥15,000</td></tr>
-      <tr><td>年维保</td><td>12 次巡检 + 紧急响应 + 版本升级</td><td>¥8,000/年</td></tr>
-    </table>
+    <div class="anchor"><div class="txt"><b>20 人规模起步 · 一次买断，数据永久归你</b>按人数、存储容量与功能模块组合实勘后正式报价，含部署交付</div><div class="from">¥12,800<small>起</small></div></div>
     <div class="cta"><div><b>💾 免费获取《企业数据主权自查清单》</b><p>看看你的数据究竟掌握在谁手里</p></div><div class="phone">186-0128-1065</div></div>
   </div>
 </div>
@@ -307,14 +295,7 @@ section{padding:60px 0}
     <div class="case"><b>📌 客户案例｜北京某律师事务所（40 人）</b>
       <p>招 1 个全职客服 3 年成本约 ¥270,000（工资 + 五险一金）；AIVtec AI 客服买断 <b>¥35,000</b>，7×24 在线，且客户数据不出内网。</p>
     </div>
-    <table class="price"><tr><th>角色</th><th>核心能力</th><th>起步价</th></tr>
-      <tr><td>智能客服</td><td>7×24 回复 + 工单 + 多语言</td><td>¥12,000</td></tr>
-      <tr><td>销售助手</td><td>线索筛选 + 自动跟进 + 话术推荐</td><td>¥25,000</td></tr>
-      <tr><td>数据分析师</td><td>自然语言查数 + 自动报表 + 预测</td><td>¥35,000</td></tr>
-      <tr><td>内容运营</td><td>自动写文章 + 多平台适配</td><td>¥18,000</td></tr>
-      <tr><td>IT 运维助手</td><td>监控 + 告警 + 自动处理</td><td>¥20,000</td></tr>
-    </table>
-    <p class="note">均含部署 + 训练 + 3 个月调优；3 年总成本约为公有云 AI 的 1/3。</p>
+    <div class="anchor"><div class="txt"><b>单个 AI 角色起步 · 一次买断，含部署与训练调优</b>按角色与业务复杂度定制，多个角色可组合；3 年总成本约为公有云 AI 的 1/3</div><div class="from">¥12,000<small>起</small></div></div>
     <div class="cta"><div><b>🤖 免费获取《AI 数字员工场景清单》</b><p>看看哪些岗位最适合交给 AI</p></div><div class="phone">186-0128-1065</div></div>
   </div>
 </div>
@@ -346,14 +327,7 @@ section{padding:60px 0}
     <div class="case"><b>📌 客户案例｜北京某制造企业（300 人，冶金行业）</b>
       <p>公有云大模型 3 年费用 ¥450,000+；AIVtec 私有化平台买断 <b>¥280,000</b>，工艺文档与生产数据全程留在内网，模型按企业语料定制。</p>
     </div>
-    <table class="price"><tr><th>服务包</th><th>内容</th><th>价格</th></tr>
-      <tr><td>平台部署包</td><td>算力平台 + 1 个模型 + 调优（已有硬件）</td><td>¥20,000</td></tr>
-      <tr><td>知识库构建包</td><td>知识库 + 检索增强部署 + 3 个月维护</td><td>¥15,000</td></tr>
-      <tr><td>标准一体机</td><td>平台 + 知识库 + 专用算力硬件，≤50 人</td><td>¥120,000</td></tr>
-      <tr><td>企业级一体机</td><td>标准机 + 多模型 + 高可用，50-200 人</td><td>¥280,000</td></tr>
-      <tr><td>超大规模定制</td><td>多卡并行 + 模型微调，200+ 人</td><td>¥500,000 起</td></tr>
-    </table>
-    <p class="note">年维保 ¥36,000（12 次巡检 + 紧急响应 + 模型升级）。</p>
+    <div class="anchor"><div class="txt"><b>已有硬件部署起步 · 数据全程不出内网</b>按模型规模、知识库体量与是否含一体机实勘后正式报价，含维保方案</div><div class="from">¥20,000<small>起</small></div></div>
     <div class="cta"><div><b>⚡ 免费获取《AI 算力平台选型指南》</b><p>公有云 vs 私有化，算清 3 年总账</p></div><div class="phone">186-0128-1065</div></div>
   </div>
 </div>
@@ -385,14 +359,7 @@ section{padding:60px 0}
     <div class="case"><b>📌 客户案例｜北京某金融机构（等保 2.0 三级达标）</b>
       <p>传统方案（设备 + 3 年维保）约 ¥1,200,000；AIVtec 内生安全架构 <b>¥680,000</b>，一次通过等保测评，安全能力内嵌网络本身。</p>
     </div>
-    <table class="price"><tr><th>服务包</th><th>内容</th><th>价格</th></tr>
-      <tr><td>架构设计包</td><td>现状评估 + 架构设计 + POC 验证（必须先做）</td><td>¥80,000</td></tr>
-      <tr><td>标准部署包</td><td>架构设计 + 全面部署 + 等保咨询，≤500 人</td><td>¥150,000</td></tr>
-      <tr><td>企业级部署包</td><td>标准包 + 高可用 + 工控协议适配</td><td>¥500,000</td></tr>
-      <tr><td>涉密网络专项</td><td>企业级包 + 国产化适配 + 涉密合规，军工/政府</td><td>¥800,000</td></tr>
-      <tr><td>年维保</td><td>12 次巡检 + 紧急响应 + 等保复评支持</td><td>¥60,000/年</td></tr>
-    </table>
-    <p class="note">等保测评费另计（测评机构收 ¥50,000-80,000）；签约即免 POC 费。</p>
+    <div class="anchor"><div class="txt"><b>架构设计与 POC 验证起步 · 先验证后部署，签约即免 POC 费</b>按网络规模、等保级别与合规要求实评后正式报价；测评机构费另计</div><div class="from">¥80,000<small>起</small></div></div>
     <div class="cta"><div><b>🔐 免费获取《内生安全架构技术白皮书》</b><p>专利原理 + 等保覆盖度对照表</p></div><div class="phone">186-0128-1065</div></div>
   </div>
 </div>
